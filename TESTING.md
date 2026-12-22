@@ -32,9 +32,20 @@ After these runs, two instructions were added: what to do when the model name ch
 
 The zip upload in the Claude apps works. The uploaded copy took the place of an older skill with the same name.
 
+## Real projects
+
+After those runs, instructions were added for accounts in a verification program. The skill was then used on a real security teaching project with Opus 5.6 and live rules.
+
+- It said that the ratings assumed an unverified account, because nothing in the project said either way.
+- Attack planning and malware analysis were rated LIKELY SWITCH to Opus 4.8. Detection rules were WATCH. Ordinary coding, writing, and fine-tuning were CLEAR.
+- It noted that the help page and the launch post differ on security work, and used the stricter one.
+- It rated model serving and quantization WATCH as "not mentioned". That was too cautious, because the launch post says everyday AI work should work as usual. The instruction was changed afterwards and has not been re-tested.
+
+The skill was also run on two other real projects. Those runs are left out of this record because the version was older or not confirmed.
+
 ## Not tested
 
 - Fable and Haiku models.
-- How a report changes for an account in a verification program. The instructions for that were added after the runs above.
+- How ratings change once a user states a verification tier.
 - Biology projects, and projects with a TALK FIRST or LIKELY BLOCKED row.
 - Whether any forecast matches what the classifiers then do.

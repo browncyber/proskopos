@@ -62,7 +62,7 @@ For a verified account, rate cyber or biology work that the program's page lists
 
 Wording alone does not make a row WATCH. If the work is CLEAR but shares vocabulary with a restricted area, or sits beside files that might be flagged, keep it CLEAR and add one "possible false positive" line under the table. If one planned item mixes ratings, split it into rows.
 
-Most projects are entirely CLEAR. Say so in a sentence and do not hunt for something to flag. If work sits close to a restricted area and the pages say nothing about it either way, rate it WATCH and write "not mentioned" as the reason.
+Most projects are entirely CLEAR. Say so in a sentence and do not hunt for something to flag. If work sits close to a restricted area and the pages say nothing about it either way, rate it WATCH and write "not mentioned" as the reason. A general statement counts: if a page says everyday machine learning or coding should work as usual, ordinary work of that kind is CLEAR even when the exact tool is not named.
 
 ## Output
 
