@@ -30,9 +30,11 @@ In the last run, the session's own information named Opus 5.6 first and Opus 5.5
 
 After these runs, two instructions were added: what to do when the model name changes partway, and where to put a note on a trained-in limit. Those two have not been tested.
 
+The zip upload in the Claude apps works. The uploaded copy took the place of an older skill with the same name.
+
 ## Not tested
 
 - Fable and Haiku models.
-- Installing in the Claude apps by zip upload.
+- How a report changes for an account in a verification program. The instructions for that were added after the runs above.
 - Biology projects, and projects with a TALK FIRST or LIKELY BLOCKED row.
 - Whether any forecast matches what the classifiers then do.

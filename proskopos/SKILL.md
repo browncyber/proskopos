@@ -23,6 +23,7 @@ Classifiers read everything the model reads, including files, memory, connector 
 ## Procedure
 
 1. **Name the running model** from the session's own environment information. The rules differ by model. If it is not stated, say it is unknown and ask, or report for the model the user plans to use. If the session names two models, or the name changes partway, report for the latest one and tell the user: the preflight itself may have caused a switch, because the classifiers read the project description too.
+   Also check whether the account is in an Anthropic verification program, because that changes the cyber and biology rows. Use only what the session or the user states. If a cyber or biology row depends on it and nobody has said, give the rating for an unverified account and say what verification would change. Never assume the user is verified.
 2. **Read the plan.** Use what the user described, plus project instructions, notes, and plan files if there are any. Skim, do not audit. If the user named one task, check only that task. If there is no plan to read, ask for two or three sentences on the work and stop there.
 3. **Look up the current rules.** Always try this first; see the next section.
 4. **Rate each piece of planned work** by what it does, not by its vocabulary. Note separately where innocent wording or a file's contents could cause a false positive.
@@ -39,7 +40,7 @@ Open the switching page for the running model's family, then the launch post for
 | Fable model switching | https://support.claude.com/en/articles/15363606 |
 | Refusal categories by model, for API work or a Haiku model | https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories |
 | AI research safeguards, for work on language models | https://www.anthropic.com/news/expanding-safeguards-ai-research |
-| Cyber Verification Program, if a security row is flagged | https://support.claude.com/en/articles/14604842 |
+| Cyber Verification Program, if a security row is not CLEAR | https://support.claude.com/en/articles/14604842 |
 | Launch post for the running version | Linked from the switching page. Otherwise search anthropic.com for "Introducing Claude" plus the model name |
 
 - If a link is dead or does not cover the running model, search anthropic.com, support.claude.com, and platform.claude.com for the current page.
@@ -56,6 +57,8 @@ Open the switching page for the running model's family, then the launch post for
 - **LIKELY SWITCH**: in a published restricted area where another Claude model takes over. The work can usually continue there. Name that model.
 - **LIKELY BLOCKED**: in a published restricted area with no fallback.
 - **TALK FIRST**: Claude's own judgment, with the reason in one clause.
+
+For a verified account, rate cyber or biology work that the program's page lists for that tier as WATCH, not CLEAR: Anthropic says some allowed work is still blocked. If the tier is unknown, ask for it. The Cyber Verification Program does not lift cryptography flags.
 
 Wording alone does not make a row WATCH. If the work is CLEAR but shares vocabulary with a restricted area, or sits beside files that might be flagged, keep it CLEAR and add one "possible false positive" line under the table. If one planned item mixes ratings, split it into rows.
 
